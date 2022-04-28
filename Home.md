@@ -11,3 +11,12 @@ Nicht erklären wofür das Item/der Öffner ist
 In Raum 1.5: Walljump (z.B.für Raum 5.5)
 
 In Raum 1.4: Feature/Item um in 4.6 weiter zu kommen
+
+Fähigkeiten/Features aus der Höhle nutzen um in der dunklen Stadt weiter zu kommen, auf Pyramide und woandes!!! 
+
+- Neue Grafiken für Höhle (Grau mit Stalaktiten) - Hellblau draußen - Dunkelblau in Höhle
+- neue Stacheln oder vergleichbares, wo man im boden stirbt
+- einzelen Steine, die von oben und unten abgerundet sind
+- einzelen Steine abrundendie in T-Kreuzung  verbunden sind
+- neue Gegner und Fallen
+- tod durch fallen in Loch/abgrund
