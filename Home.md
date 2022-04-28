@@ -5,7 +5,7 @@ Ideen:
 3. Ohne Items in Höhle kommt man in der dunklen Statd nicht weiter
 4. Raum 6.6 geht wieder in die dunkle Stadt
 
-In Raum 1.6: Öffner für Wasserfall oder Item um durch Wasserfall zu laufen (Wasserfall in Raum: 
+In Raum 1.6: Öffner für Wasserfall oder Item um durch Wasserfall zu laufen (Wasserfall in Raum 3.4: 
 Nicht erklären wofür das Item/der Öffner ist
 
 In Raum 1.5: Walljump (z.B.für Raum 5.5)
