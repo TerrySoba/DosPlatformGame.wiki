@@ -4,3 +4,10 @@ Ideen:
 2. Dunkle Stadt findet man ein Jetpack um über lange Abgründe zu kommen (Das darf nur für die länge sein, nicht um in die Höhe zu kommen)
 3. Ohne Items in Höhle kommt man in der dunklen Statd nicht weiter
 4. Raum 6.6 geht wieder in die dunkle Stadt
+
+In Raum 1.6: Öffner für Wasserfall oder Item um durch Wasserfall zu laufen (Wasserfall in Raum: 
+Nicht erklären wofür das Item/der Öffner ist
+
+In Raum 1.5: Walljump (z.B.für Raum 5.5)
+
+In Raum 1.4: Feature/Item um in 4.6 weiter zu kommen
